@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OOP Revision | Exam Practice</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div>
+        <p class="eyebrow">OCR A Level Computer Science</p>
+        <h1>OOP Exam Practice</h1>
+      </div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Theory</a>
+        <a href="games.html">Games</a>
+        <a class="active" href="exam.html">Exam Practice</a>
+        <a href="resources.html">Refactoring Tasks</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-grid">
+    <section class="hero-card">
+      <h2>Auto-marked questions and mark schemes</h2>
+      <p>Use the MCQs for quick recall, then attempt longer OCR-style written questions before revealing the mark scheme.</p>
+    </section>
+
+    <section class="card">
+      <h2>Section A: Quick-fire MCQs</h2>
+      <div id="mcq-area"></div>
+      <button id="submit-mcqs" class="primary-button">Submit MCQs</button>
+      <div id="mcq-feedback" class="feedback-box hidden"></div>
+    </section>
+
+    <section class="card">
+      <h2>Section B: Written Exam Questions</h2>
+      <div id="written-area"></div>
+    </section>
+  </main>
+
+  <script src="js/exam.js"></script>
+</body>
+</html>

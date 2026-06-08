@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OOP Revision | Games</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div>
+        <p class="eyebrow">OCR A Level Computer Science</p>
+        <h1>OOP Revision Games</h1>
+      </div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Theory</a>
+        <a class="active" href="games.html">Games</a>
+        <a href="exam.html">Exam Practice</a>
+        <a href="resources.html">Refactoring Tasks</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-grid">
+    <section class="hero-card">
+      <h2>Repeatable retrieval practice</h2>
+      <p>Each game randomly selects from a scenario bank and avoids repeats until every scenario in that game has been used.</p>
+      <div class="stats-strip" aria-label="Game progress statistics">
+        <span>Games completed: <strong id="games-completed">0</strong> / 4</span>
+        <span>Total correct: <strong id="total-correct">0</strong></span>
+        <span>Current streak: <strong id="current-streak">0</strong></span>
+      </div>
+      <button class="secondary-button" id="reset-games">Reset progress</button>
+    </section>
+
+    <section class="game-grid">
+      <article class="card game-card">
+        <h3>Terminology Quest</h3>
+        <p>Identify the OOP concept from OCR-style definitions and examples.</p>
+        <button class="primary-button" data-game="terminology">Start random round</button>
+      </article>
+      <article class="card game-card">
+        <h3>Build a Class</h3>
+        <p>Sort scenario items into attributes, methods, constructor data, or irrelevant extras.</p>
+        <button class="primary-button" data-game="class-builder">Start random round</button>
+      </article>
+      <article class="card game-card">
+        <h3>Code Prediction</h3>
+        <p>Trace short OOP code snippets and predict the output or behaviour.</p>
+        <button class="primary-button" data-game="prediction">Start random round</button>
+      </article>
+      <article class="card game-card">
+        <h3>Refactor Sorter</h3>
+        <p>Drag procedural variables and functions into the correct OOP design areas.</p>
+        <button class="primary-button" data-game="drag-refactor">Start random round</button>
+      </article>
+    </section>
+
+    <section id="game-area" class="card hidden" aria-live="polite"></section>
+  </main>
+
+  <script src="js/games.js"></script>
+</body>
+</html>
